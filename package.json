@@ -1,0 +1,16 @@
+{
+  "name": "agent-router",
+  "version": "1.0.0",
+  "description": "Agent-based model routing for LLM proxies",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fullstacktard/agent-router.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": ["agent", "router", "llm", "proxy", "model-routing"],
+  "author": "fullstacktard",
+  "license": "MIT"
+}
