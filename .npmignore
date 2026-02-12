@@ -1,0 +1,12 @@
+src/
+tsconfig.json
+tsconfig.tsbuildinfo
+*.test.ts
+tests/
+test-*.mjs
+.git/
+.gitignore
+.claude/
+.serena/
+node_modules/
+coverage/

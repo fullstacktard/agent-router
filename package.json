@@ -10,7 +10,22 @@
   "publishConfig": {
     "access": "public"
   },
-  "keywords": ["agent", "router", "llm", "proxy", "model-routing"],
+  "keywords": [
+    "agent",
+    "router",
+    "llm",
+    "proxy",
+    "model-routing"
+  ],
   "author": "fullstacktard",
-  "license": "MIT"
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "bugs": {
+    "url": "https://github.com/fullstacktard/agent-router/issues"
+  },
+  "homepage": "https://github.com/fullstacktard/agent-router#readme"
 }
